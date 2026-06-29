@@ -1,0 +1,31 @@
+{
+  "name": "shiva-portfolio",
+  "version": "1.0.0",
+  "description": "Professional Portfolio Website - Shiva | Product Manager & Software Engineer",
+  "author": "Shiva",
+  "license": "MIT",
+  "main": "index.html",
+  "scripts": {
+    "start": "open index.html",
+    "build": "echo 'Portfolio is ready to deploy'",
+    "deploy": "netlify deploy --prod"
+  },
+  "keywords": [
+    "portfolio",
+    "personal-website",
+    "product-manager",
+    "software-engineer",
+    "full-stack",
+    "data-science"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/shiva/portfolio.git"
+  },
+  "devDependencies": {
+    "netlify-cli": "^latest"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
